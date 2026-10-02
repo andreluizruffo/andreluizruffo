@@ -39,6 +39,6 @@ I use AI tools (Claude Code) every day: I ask for a plan before code, review eve
 
 [LinkedIn](https://www.linkedin.com/in/andreluizruffo)
 
----
+--
 
 🇧🇷 **Em português:** desenvolvedor full stack (React, TypeScript, Node.js, PostgreSQL, Supabase, n8n). Levei do zero à produção uma plataforma de membros para uma empresa de educação, hoje com mais de 1.400 alunos cadastrados. Aberto a vagas remotas.
