@@ -8,11 +8,11 @@ Full-stack developer from Brazil. I build web applications end to end — databa
 |---|---|---|---|
 | **Estante Digital** | Store for digital products with Pix and card payments through the Pagsmile gateway (sandbox). Catalog, JWT login with refresh-token rotation, checkout, real-time payment status, transaction history with a per-payment event timeline, signed webhook, Swagger docs, Docker, CI and automated tests. | React, Express, Prisma, PostgreSQL, Jest | [Live app](https://estante-digital.onrender.com) · [API docs](https://estante-digital.onrender.com/api/docs) · [Code](https://github.com/andreluizruffo/estante-digital) |
 | **DevFlow** *(in progress)* | SaaS for freelancers and small teams: clients, projects, Kanban tasks and an AI assistant. Multi-tenant, JWT auth. | React, Express, Prisma, PostgreSQL | [Code](https://github.com/andreluizruffo/devflow) |
-| **Indicadores BR** | Data pipeline that collects Brazilian Central Bank indicators (USD, Selic, CDI, IPCA, IGP-M), loads them incrementally into PostgreSQL and serves them through an API with a chart dashboard. 20 pytest tests, Docker Compose, CI on GitHub Actions. | Python, FastAPI, PostgreSQL, Docker | [Code](https://github.com/andreluizruffo/indicadores-br) |
+| **Indicadores BR** | Data pipeline that collects Brazilian Central Bank indicators (USD, Selic, CDI, IPCA, IGP-M), loads them incrementally into PostgreSQL and serves them through an API with a chart dashboard. Scheduled daily ingestion on GitHub Actions, 22 pytest tests, Docker Compose, CI. | Python, FastAPI, PostgreSQL, Docker | [Live dashboard](https://indicadores-br.onrender.com) · [API docs](https://indicadores-br.onrender.com/docs) · [Code](https://github.com/andreluizruffo/indicadores-br) |
 | **Tumble Gems** | Cascade slot game for the browser. Game rules as pure functions tested with Vitest; math calibrated by simulating 1 million rounds; auto-deploy to GitHub Pages. | TypeScript, React 19, PixiJS 8 | [Play](https://andreluizruffo.github.io/tumble-gems/) · [Code](https://github.com/andreluizruffo/tumble-gems) |
 | **Empório da Música agent** | Customer-service agent for a fictional instrument store. Uses function calling to search products, read the policy manual and hand complex cases to a human. | Python, LLM API | [Code](https://github.com/andreluizruffo/emporio-musica-agent) |
 
-> The live app on Render sleeps when idle: the first load can take about a minute.
+> The live apps on Render sleep when idle: the first load can take about a minute.
 
 ### Production experience
 
